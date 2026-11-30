@@ -1,0 +1,5 @@
+Modulación,Señales evaluadas,Aciertos,Errores,Precisión (%),Error (%)
+ASK,200,200,0,100.0,0.0
+FSK,200,200,0,100.0,0.0
+PSK,200,198,2,99.0,1.0
+QAM,200,200,0,100.0,0.0
